@@ -26,6 +26,7 @@ a seismograph you can hold, and — under the VooV name — an AI workspace.
 | **GPX Explore** | A GPX track viewer for iOS and Mac, with elevation-coloured tracks. | [App Store](https://apps.apple.com/us/app/id6745435014) |
 | **WorkoutGPX** | Turns Apple Health workouts into GPX files. | [App Store](https://apps.apple.com/us/app/id6743941036) |
 | **Seismica** | A live earthquake map. | [App Store](https://apps.apple.com/us/app/id6746057677) |
+| **MyFoodAnalysis** | Nutrition facts from USDA FoodData Central, rankings by nutrient and a Food Finder that searches by twelve nutrients at once. Free, on the web. How the data is curated is open source. | [myfoodanalysis.com](https://www.myfoodanalysis.com/) · [myfoodanalysis-data](https://github.com/objectgraph/myfoodanalysis-data) |
 
 The AI work — **Catalyst**, every AI in one workspace — lives in the
 [voovai](https://github.com/voovai) organization.
